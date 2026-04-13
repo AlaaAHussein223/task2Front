@@ -1,0 +1,88 @@
+.container{
+    width: 450px;
+    height: 700px;
+    /* height: auto; */
+    border-radius: 20px;
+    box-shadow: 20px 20px 50px rgba(0,0,0,0.5);
+    margin-top: 20px;
+}
+.container img{
+ width: 400px;
+ height: 400px;
+ margin-left: 25px;
+ 
+}
+.paragraph{
+    margin-left: 25px;
+}
+.fa-star{
+    /* color: gold; */
+    color:#f59e0b;
+    font-size: 25px;
+    
+}
+/* .fa-star-half{
+    color: gold;
+    font-size: 20px;
+} */
+ .fa-star-half-stroke{
+    /* color: gold; */
+    color:#f59e0b;
+    font-size: 25px;
+}
+.stars{
+    display: flex;
+    gap: 5px;
+
+}
+a{
+    color:#506784;
+    font-size: 20px;
+    margin-left: 20px;
+}
+span{
+    color:#156ddc;
+    font-size: 20px;
+}
+select{
+    /* margin-left: 25px; */
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+.buttons{
+    display: flex;
+    gap: 10px;
+    /* margin-left: 25px; */
+    margin-top: 10px;
+}
+.btn1{
+    background-color:#ffd15c;
+    color: black;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 20px;
+    font-family:Tahoma, sans-serif ;
+    font-size: large;
+}
+.btn2{
+    background-color: #f59e0b;
+    color: black;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 20px;
+    font-family:Tahoma, sans-serif ;
+    font-size: large;
+
+}
+.p1{
+    color:#218e41;
+    font-size: 20px;
+    font-weight: bold;
+    font-family:Tahoma, sans-serif;
+}
+.p2{
+    color:black;
+    font-size: 20px;
+    font-family:Tahoma, sans-serif;
+}
+
